@@ -3,7 +3,7 @@ On this page, we include our quick guides.
 
 ## Submitting PR for NLP Newsletter Issue
 
-First, I need to send you an invite to push to the repository. Just send me an email with your GitHub account and I will add you. If I added you as a [contributer](https://github.com/dair-ai/dair-ai.github.io/people) already, you don't need to request again. 
+First, I need to send you an invite to push to the repository. Just send me an email (ellfae@gmail.com) or Slack message (@elvis) with your GitHub account and I will add you to repo. If I added you as a [contributer](https://github.com/dair-ai/dair-ai.github.io/people) already, you don't need to request again. 
 
 If you would like to be added as an official writer to the publication, I will need the following information from you (replace the items in CAPS):
 
@@ -16,7 +16,7 @@ GITHUB_USERNAME:
   instagram: INSTAGRAM_USERNAME (OPTIONAL)
   github: GITHUB_USERNAME (OPTIONAL)
 ```
-In addition, send me your preferred photo to appear on the website. Send me the info at ellfae@gmail.com.
+In addition, send me your preferred photo/avatar to appear on the website. Send me the info at ellfae@gmail.com or via Slack.
 
 If you don't want to include your personal info, then I can just post the translated newsletter under my name and you can skip the steps above.
 
@@ -39,4 +39,4 @@ If you don't want to include your personal info, then I can just post the transl
 
 4. When you commit the publication choose the **"Create a new branch for this commit and start a pull request"** option. We will review it and if all is well, we are ready to put the translation live on the website.
 
-Thanks for contributing to the publication.
+Thanks for contributing to the publication!
