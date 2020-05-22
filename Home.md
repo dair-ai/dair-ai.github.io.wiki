@@ -8,14 +8,16 @@ dair.ai aims to provide an inclusive and open platform for learning and encourag
 
 Here are other places you can learn more about dair.ai and our work:
 
-Website: https://dair.ai/
+**Website:** https://dair.ai/
 
-Slack group: https://join.slack.com/t/dairai/shared_invite/zt-dv2dwzj7-F9HT047jIGkunNKv88lQ~g
+**Slack group:** https://join.slack.com/t/dairai/shared_invite/zt-dv2dwzj7-F9HT047jIGkunNKv88lQ~g
 
-GitHub: https://github.com/dair-ai
+**GitHub:** https://github.com/dair-ai
 
-Ongoing projects managed here: https://github.com/orgs/dair-ai/projects/8
+**Ongoing projects managed here:** https://github.com/orgs/dair-ai/projects/8
 
-Meetup page: https://www.meetup.com/dair-ai/
+**Meetup/Events page:** https://www.meetup.com/dair-ai/
 
-Twitter: https://twitter.com/dair_ai
+**Twitter:** https://twitter.com/dair_ai
+
+**Newsletter:** https://dair.ai/newsletter/
