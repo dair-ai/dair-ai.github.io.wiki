@@ -1,6 +1,6 @@
-There are different ways you can contribute to dair.ai. Below we summarize some of the available roles. If you are interested in any role, please let me know at ellfae@gmail.com or via Slack (@elvis). Note that the roles below are tentative and their definitions will vary depending on the exact role and project you are working on. 
+There are different ways you can contribute to dair.ai. Below we summarize some of the currently available roles. If you are interested in any role, please let me know at ellfae@gmail.com or via Slack (@elvis). Note that the roles below are tentative and their definitions and expectations will vary depending on the level of experience and project you are working on. As new roles emerge they will be announced here.
 
-Please note that some of the roles defined below require skills that assume some level of expertise. However, we encourage others that are just getting started and are interested in any of the roles to join the #mentoring channel in our Slack. There we will provide guidance and get you involved. 
+Please note that some of the roles defined below require skills that assume some level of expertise. These skills are not strict, we encourage others that are just getting started and are interested in any of the roles to join the #mentoring channel in our Slack. There we will provide guidance and get you involved. 
 
 ---
 
