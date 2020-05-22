@@ -1,4 +1,4 @@
-## Getting Started 
+## Leads
 
 We are making a call for contributors to lead and own projects. General responsibilities will include:
 - Taking ownership of projects
@@ -11,5 +11,9 @@ We are making a call for contributors to lead and own projects. General responsi
 - Reporting progress
   - typically will include regular meetings to discuss progress/ideas
   - involves leads and corresponding volunteers
+
+## Individual Contributors
+
+We are also looking for volunteers (individual contributors) to work closely with leads. Volunteers are individual contributors (researchers, writers, editors, engineers,…). Responsibilities will be based on the specific projects involved (TBA).
 
 
