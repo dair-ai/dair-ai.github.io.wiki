@@ -1,3 +1,5 @@
+There are different ways you can contribute to dair.ai. Below we summarize the two main categories: Leads and Individual Contributors. 
+
 ## Leads
 
 We are making a call for contributors to lead and own projects. General responsibilities will include:
