@@ -1,6 +1,6 @@
 ## About dair.ai
 
-Welcome to the dair-ai.github.io wiki!
+Welcome to the official dai.ai Wiki!
 
 dair.ai is a community-driven effort to democratize artificial intelligence research, education, and technologies.
 
@@ -21,3 +21,6 @@ Here are other places you can learn more about dair.ai and our work:
 **Twitter:** https://twitter.com/dair_ai
 
 **Newsletter:** https://dair.ai/newsletter/
+
+---
+
