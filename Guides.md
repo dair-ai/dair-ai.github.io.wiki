@@ -1,4 +1,5 @@
 On this page, we include our quick guides.
+- How to Submit a translation for the NLP Newsletter?
 
 
 ## Submitting PR for NLP Newsletter Issue
