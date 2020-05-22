@@ -1,6 +1,8 @@
+## Roles
+
 There are different ways you can contribute to dair.ai. Below we summarize the two main categories: Leads and Individual Contributors. 
 
-## Leads
+### Leads
 
 We are making a call for contributors to lead and own projects. General responsibilities will include:
 - Taking ownership of projects
@@ -14,8 +16,10 @@ We are making a call for contributors to lead and own projects. General responsi
   - typically will include regular meetings to discuss progress/ideas
   - involves leads and corresponding volunteers
 
-## Individual Contributors
+### Individual Contributors
 
 We are also looking for volunteers (individual contributors) to work closely with leads. Volunteers are individual contributors (researchers, writers, editors, engineers,…). Responsibilities will be based on the specific projects involved (TBA).
+
+Check out all our individual contributors [here].
 
 
