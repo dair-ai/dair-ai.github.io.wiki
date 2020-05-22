@@ -3,7 +3,7 @@ On this page, we include our quick guides.
 
 ## Submitting PR for NLP Newsletter Issue
 
-First, I need to send you an invite to push to the repository. Just send me an email with your GitHub account and I will add you. If I added you as a [contributer](https://github.com/dair-ai/dair-ai.github.io/people) already, ignore it. 
+First, I need to send you an invite to push to the repository. Just send me an email with your GitHub account and I will add you. If I added you as a [contributer](https://github.com/dair-ai/dair-ai.github.io/people) already, you don't need to request again. 
 
 If you would like to be added as an official writer to the publication, I will need the following information from you (replace the items in CAPS):
 
