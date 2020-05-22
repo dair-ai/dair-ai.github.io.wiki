@@ -1,4 +1,4 @@
-The following is a list of all the wonderful team members helping to democratize AI education, research, and technologies:
+The following is a list of all the wonderful people helping to democratize AI education, research, and technologies:
 
 | Name | Roles | Responsibilities | Contact |
 |------|-------|----------------| ----- |
