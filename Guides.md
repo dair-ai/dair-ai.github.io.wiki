@@ -20,7 +20,7 @@ In addition, send me your preferred photo/avatar to appear on the website. Send 
 
 If you don't want to include your personal info, then I can just post the translated newsletter under my name and you can skip the steps above.
 
-#### Submitting the PR
+#### Submitting the PR:
 
 1. Go to this `_posts` [folder](https://github.com/dair-ai/dair-ai.github.io/tree/master/_posts) of the website and download the raw `.md` file corresponding to the NLP Newsletter that you are translating. 
 
