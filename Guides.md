@@ -1,12 +1,21 @@
 On this page, we include our quick guides.
 
 Here is the list of guides:
+- [How to publish articles for dair.ai?]
 - [How to Submit a translation for the NLP Newsletter?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#submitting-pr-for-nlp-newsletter-issue)
 
+## How to Publish for dair.ai?
+- Once you have an idea of an article, the first step is to reach out to the editing team in the #editors Slack channel. They will inform you of the process and provide you the necessary guidance.   
+- After they approve the idea, then the next step is to submit a draft of your article. We prefer that the draft be submitted either using Medium or Google Doc so that we can provide you feedback and review the article. 
+  - if you choose Medium, this short [video](https://www.youtube.com/watch?v=LI_aUGwOuZI) demonstrates the steps to submit the draft. Remember also that all our articles are kept open so make sure to disable the "Allow curators to recommend my story to interested readers. Recommended stories are part of Medium’s metered paywall." option before submitting the draft to the dair.ai Medium publication.
+  - Note that we publish the articles in both Medium and on our main [website](https://dair.ai/). We can take care of the migration to the main website or you can also submit a PR [here](https://github.com/dair-ai/dair-ai.github.io) if you are familiar with GitHub Pages. (See this [section](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#submitting-pr-for-nlp-newsletter-issue) for more info). This [video](https://www.youtube.com/watch?v=yax2mcVKnmo) shows one way how you can submit your markdown article.
+- To document the process of publication, we ask that you open a GitHub issue [here](https://github.com/dair-ai/dair-ai.github.io/issues/new). The issue can be titled "[A] Name of the article" and assigned an "under review" label. This step helps us to easily assign and track all ongoing articles that are under review.
+- Reach out to the editors in the #editors channel and wait for reviews and approval. 
+- After the article 
 
 ## Submitting PR for NLP Newsletter Issue
 
-First, I need to send you an invite to push to the repository. Just send me an email (ellfae@gmail.com) or Slack message (@elvis) with your GitHub account and I will add you to repo. If I added you as a [contributer](https://github.com/dair-ai/dair-ai.github.io/people) already, you don't need to request again. 
+First, I need to send you an invite to push to the repository. Just send me an email (ellfae@gmail.com) or Slack message (@elvis) with your GitHub account and I will add you to the repo. If I added you as a [contributer](https://github.com/dair-ai/dair-ai.github.io/people) already, you don't need to request again. 
 
 If you would like to be added as an official writer to the publication, I will need the following information from you (replace the items in CAPS):
 
