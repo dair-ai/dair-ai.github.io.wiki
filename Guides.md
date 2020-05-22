@@ -1,5 +1,5 @@
 On this page, we include our quick guides.
-- How to Submit a translation for the NLP Newsletter?
+- [How to Submit a translation for the NLP Newsletter?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#submitting-pr-for-nlp-newsletter-issue)
 
 
 ## Submitting PR for NLP Newsletter Issue
