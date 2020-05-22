@@ -1,7 +1,7 @@
 On this page, we include our quick guides.
 
 Here is the list of guides:
-- [How to publish articles for dair.ai?]
+- [How to publish articles for dair.ai?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#how-to-publish-for-dairai)
 - [How to Submit a translation for the NLP Newsletter?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#submitting-pr-for-nlp-newsletter-issue)
 
 ## How to Publish for dair.ai?
@@ -10,8 +10,9 @@ Here is the list of guides:
   - if you choose Medium, this short [video](https://www.youtube.com/watch?v=LI_aUGwOuZI) demonstrates the steps to submit the draft. Remember also that all our articles are kept open so make sure to disable the "Allow curators to recommend my story to interested readers. Recommended stories are part of Medium’s metered paywall." option before submitting the draft to the dair.ai Medium publication.
   - Note that we publish the articles in both Medium and on our main [website](https://dair.ai/). We can take care of the migration to the main website or you can also submit a PR [here](https://github.com/dair-ai/dair-ai.github.io) if you are familiar with GitHub Pages. (See this [section](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#submitting-pr-for-nlp-newsletter-issue) for more info). This [video](https://www.youtube.com/watch?v=yax2mcVKnmo) shows one way how you can submit your markdown article.
 - To document the process of publication, we ask that you open a GitHub issue [here](https://github.com/dair-ai/dair-ai.github.io/issues/new). The issue can be titled "[A] Name of the article" and assigned an "under review" label. This step helps us to easily assign and track all ongoing articles that are under review.
-- Reach out to the editors in the #editors channel and wait for reviews and approval. 
-- After the article 
+- A good article typically avoids speculation. Look at our previously published articles here if you want to know more about what components are good to have and what to avoid in your writing. You can also check out these [slides](https://docs.google.com/presentation/d/1V2cNJjaGH0EeEeO2-WMUFPXeD8iHWtQZE17NeHZ6cfU/edit?usp=sharing) for some writing tips. 
+- After the review phase, we are now ready to get your work published.
+- If you have any further questions reach out to the editors in the #editors channel and wait for reviews and approval.
 
 ## Submitting PR for NLP Newsletter Issue
 
