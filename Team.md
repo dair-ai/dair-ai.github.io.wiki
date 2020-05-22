@@ -2,4 +2,4 @@ The following is a list of all the wonderful team members helping to democratize
 
 | Name | Roles | Responsibilities | Contact |
 |------|-------|----------------| ----- |
-|Elvis Saravia | Founder, Lead Editor | Leading projects and all dair.ai initiatives. Also responsible for learning publication efforts.| [Twitter](https://twitter.com/omarsar0), @omarsar, ellfae@gmail.com
+|Elvis Saravia | Founder, Lead Editor | Leading projects and all dair.ai initiatives. Also responsible for learning publication efforts.| [Twitter](https://twitter.com/omarsar0), [GitHub](https://github.com/omarsar), ellfae@gmail.com
