@@ -3,4 +3,7 @@ First of all, thanks for your interest to contribute to our initiatives. This pa
 
 You can check out our wonderful team here. 
 
+Before you get started on your journey with us, here are a few tips:
+- Watch this [video recording](https://youtu.be/-TDQ7xyJETo) that provides more details about some of our ongoing projects. Note that the notes/doc we used during the video recording has been moved to this Wiki page. Essentially, this Wiki is now our canonical source that includes all information about our projects and how you can contribute.
+
 ## Projects
