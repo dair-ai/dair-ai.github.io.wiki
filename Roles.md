@@ -105,7 +105,7 @@ Be responsible for outreach and expanding public relations, including:
 - Communicating to sponsors and partners
 - Connecting with other communities
 
-Required Skills/Expectations:
+**Required Skills/Expectations:**
 - Ability to work in a remote and collaborative setting
 - Team player
 
