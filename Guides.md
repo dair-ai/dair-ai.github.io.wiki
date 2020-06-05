@@ -2,7 +2,7 @@ On this page, we include our quick guides.
 
 Here is the list of guides:
 - [How to publish articles for dair.ai?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#how-to-publish-for-dairai)
-- [NLP Newsletter - Request for Submissions]()
+- [NLP Newsletter - Request for Submissions](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#nlp-newsletter---request-for-submissions)
 - [How to Submit a translation for the NLP Newsletter?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#submitting-pr-for-nlp-newsletter-issue)
 
 ## How to Publish for dair.ai?
