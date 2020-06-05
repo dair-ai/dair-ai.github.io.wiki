@@ -2,6 +2,7 @@ On this page, we include our quick guides.
 
 Here is the list of guides:
 - [How to publish articles for dair.ai?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#how-to-publish-for-dairai)
+- [NLP Newsletter - Request for Submissions]()
 - [How to Submit a translation for the NLP Newsletter?](https://github.com/dair-ai/dair-ai.github.io/wiki/Guides#submitting-pr-for-nlp-newsletter-issue)
 
 ## How to Publish for dair.ai?
@@ -14,6 +15,25 @@ Here is the list of guides:
 - Looking for impressive figures to include in your article? Then you might just find it [here](https://docs.google.com/presentation/d/11mR1nkIR9fbHegFkcFq8z9oDQ5sjv8E3JJp1LfLGKuk/edit?usp=sharing). We provide assets that will help you come up with your custom figures. If you are struggling then let us know and we will help you come up with appropriate and compelling visuals for your articles.
 - After the review phase, we are now ready to get your work published.
 - If you have any further questions reach out to the editors in the #editors channel and wait for reviews and approval.
+
+## NLP Newsletter - Request for Submissions
+Please submit an ML or NLP tool, tutorial, blog post, research paper, dataset, or article, etc. that you believe could be useful/interesting for our community. Every week our team will select from this list to feature in the NLP Newsletter and on our social media websites. If you would like to subscribe to the newsletter visit this link: https://dair.ai/newsletter/
+
+Please make sure that the link you are sharing is valid and leads to an open resource. 
+
+Please provide the following information in the weekly "Request for Submission" GitHub issue:
+- Author
+- Category:
+  - Research / Publication
+  - Article / Blog post
+  - Tool
+  - Tutorial
+  - Dataset
+  - Education
+  - Other (please specify)
+- Title of submission
+- Short description (3-5 sentences)
+- Link to resource
 
 ## Submitting PR for NLP Newsletter Issue
 
