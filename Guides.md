@@ -35,6 +35,17 @@ Please provide the following information in the weekly "Request for Submission" 
 - Short description (3-5 sentences)
 - Link to resource
 
+### An example of a submission:
+**Author:** Elvis Saravia
+
+**Category:** Tool
+
+**Title of submission:** ML Visuals
+
+**Short description:** ML Visuals contains figures and templates which you can reuse and customize to improve your scientific writing.
+
+**Link to resource:** https://github.com/dair-ai/ml-visuals
+
 ## Submitting PR for NLP Newsletter Issue
 
 First, I need to send you an invite to push to the repository. Just send me an email (ellfae@gmail.com) or Slack message (@elvis) with your GitHub account and I will add you to the repo. If I added you as a [contributer](https://github.com/dair-ai/dair-ai.github.io/people) already, you don't need to request again. 
