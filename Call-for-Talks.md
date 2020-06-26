@@ -20,9 +20,11 @@ If you would like to deliver a talk, reach out to me at ellfae@gmail.com (with e
 - Short description of the talk (1-3 paragraphs)
 - Provide a picture of yourself to use for the talk's promotion materials
 
+The talk should be no longer than 1 hour. Provide time for the audience to ask questions. We will help moderate questions.
+
 Check out one of our recent talks ([101 Ways to Solve Search](https://www.meetup.com/dair-ai/events/270890126/)) for an example.
 
-We will help you schedule, announce, and promote your talk using our different channels. Feel free to reach out to me at ellfae@gmail.com if you have any questions about how to get involve with this initiative or any other projects. 
+We will help you schedule, announce, and promote your talk using our different channels. Feel free to reach out to me at ellfae@gmail.com if you have any questions about how to get involved with this initiative or any other projects. 
 
 Other information you may find useful:
 - Website: https://dair.ai/
