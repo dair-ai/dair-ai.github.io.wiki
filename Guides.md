@@ -21,30 +21,7 @@ Please submit an ML or NLP tool, tutorial, blog post, research paper, dataset, o
 
 Please make sure that the link you are sharing is valid and leads to an open resource. 
 
-Please provide the following information in the weekly "Request for Submission" GitHub issue:
-- Author
-- Category:
-  - Research / Publication
-  - Article / Blog post
-  - Tool
-  - Tutorial
-  - Dataset
-  - Education
-  - Other (please specify)
-- Title of submission
-- Short description (3-5 sentences)
-- Link to resource
-
-### An example of a submission:
-**Author:** Elvis Saravia
-
-**Category:** Tool
-
-**Title of submission:** ML Visuals
-
-**Short description:** ML Visuals contains figures and templates which you can reuse and customize to improve your scientific writing.
-
-**Link to resource:** https://github.com/dair-ai/ml-visuals
+Please use the following [form](https://forms.gle/3RPz1wUeHNG6VgAJ8) to make a submission to be considered for an upcoming issue of the NLP Newsletter.
 
 ## Submitting PR for NLP Newsletter Issue
 
