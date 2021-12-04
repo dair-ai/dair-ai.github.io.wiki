@@ -1,12 +1,12 @@
-## About dair.ai
+## About DAIR.AI
 
 Welcome to the official dai.ai Wiki!
 
-dair.ai is a community-driven effort to democratize artificial intelligence research, education, and technologies.
+DAIR.AI aims to democratize artificial intelligence research, education, and technologies.
 
-dair.ai aims to provide an inclusive and open platform for learning and encouraging high-impact contributions to the field of artificial intelligence.
+DAIR.AI aims to provide an inclusive and open platform for learning and encourage high-impact contributions to the field of artificial intelligence.
 
-Here are other places you can learn more about dair.ai and our work:
+Here are other places you can learn more about DAIR.AI and our work:
 
 **Website:** https://dair.ai/
 
@@ -19,8 +19,6 @@ Here are other places you can learn more about dair.ai and our work:
 **Meetup/Events page:** https://www.meetup.com/dair-ai/
 
 **Twitter:** https://twitter.com/dair_ai
-
-**Newsletter:** https://dair.ai/newsletter/
 
 ---
 
