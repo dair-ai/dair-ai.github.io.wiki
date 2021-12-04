@@ -10,7 +10,7 @@ Here are other places you can learn more about dair.ai and our work:
 
 **Website:** https://dair.ai/
 
-**Slack group:** https://join.slack.com/t/dairai/shared_invite/zt-dv2dwzj7-F9HT047jIGkunNKv88lQ~g
+**Slack group:** https://join.slack.com/t/dairai/shared_invite/zt-pcxkmoip-b4nJkci8L_dynpMwLvlCcQ
 
 **GitHub:** https://github.com/dair-ai
 
