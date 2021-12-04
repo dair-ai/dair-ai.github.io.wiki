@@ -1,6 +1,6 @@
 Hi, 
 
-I am Elvis, founder and organizer here at dair.ai (a community-driven effort to democratize AI research, education, and technologies). I am also an independent NLP research scientist and help lead some of our community projects which can be found [here](https://github.com/dair-ai).
+I am Elvis, founder and organizer here at DAIR.AI (a community-driven effort to democratize AI research, education, and technologies). I am also an independent NLP research scientist and help lead some of our community projects which can be found [here](https://github.com/dair-ai).
 
 In the past few weeks, we have been experimenting with several types of presentations and collaborating with ML/NLP researchers and engineers to deliver remote talks for our community. See our upcoming and past talks on our new Meetup [page](https://www.meetup.com/dair-ai/). Some of those talks are now being hosted on our [NLP Newsletter](https://github.com/dair-ai/nlp_newsletter) and [YouTube page](https://www.youtube.com/channel/UCyna_OxOWL7IEuOwb7WhmxQ?view_as=subscriber) for more visibility and exposure to the work and author.
 
